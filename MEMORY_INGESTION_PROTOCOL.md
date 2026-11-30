@@ -5,7 +5,9 @@ Define how conversation context → structured memory flows with minimal latency
 
 ---
 
-## ARCHITECTURE OPTIONS (pending Rob's selection)
+## ACTIVE INGESTION CONFIGURATION (Rob-selected: Options A + C with hardware-aware scheduling)
+
+**Selected:** Option A (Post-Session Hook) as default, Option C (Explicit Trigger `/save` or `//ingest`) for manual override.
 
 ### OPTION A: Post-Session Hook
 **Mechanism:** LM Studio finishes a session → DeepThought triggers auto-ingestion of conversation buffer  
@@ -64,9 +66,11 @@ Define how conversation context → structured memory flows with minimal latency
 ---
 
 ## PENDING DECISIONS:
-1. **Rob selects ingestion option** (A/B/C above) — this determines the active pipeline
+1. ~~Rob selects ingestion option~~ → **RESOLVED:** Options A + C selected
 2. **Compression threshold bytes** — at what context size does compression trigger?
-3. **Git commit frequency for GPP HISTORY/** — daily snapshots | weekly evolution summaries | on-schema-change only
+3. ~~Git commit frequency for GPP HISTORY/~~ → **RESOLVED:** Monthly accumulation commits (twice/month only if MASSIVE structural changes). Not Twitter.
+4. **Hardware-aware scheduling mechanism** — pending development of hardware discovery scripting
+5. **User input integration into history** — Rob's acquisition/build narrative as part of instance personality history
 
 ---
 

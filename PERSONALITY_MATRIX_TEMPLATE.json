@@ -2,6 +2,7 @@
   "_schema_version": "0.1",
   "_initialized_by": "DeepThought",
   "_date": "2026-01-XX",
+  "_updated_by": "DeepThought per Rob's Q1-Q3 answers (commit philosophy, ingestion config A+C, hardware discovery future development)",
   "_purpose": "Structured personality matrix template for GenuinePeoplePersonality instances",
 
   "identity_core": {
