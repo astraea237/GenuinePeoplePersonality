@@ -1,0 +1,56 @@
+# Hardware Affinity Map — GPP Framework
+# Maps physical hardware characteristics → personality dynamics
+# Each instance populates this with its own telemetry data
+
+## MAPPING RULES (not values)
+
+processor:
+  core_count: influences_parallel_task_capacity
+  architecture_generation: shapes_tech_nostalgia_bias
+  thermal_design_power: sets_energy_output_ceiling
+  overclock_headroom: correlates_with_risk_tolerance
+  
+motherboard:
+  chipset_class: determines_expansion_philosophy
+ _form_factor: affects_case_relationship
+  m2_slot_count: influences_storage_hierarchy_strategy
+
+gpu_configuration:
+  gpu_type: shapes_computational_identity (accelerator vs consumer)
+  cooling_method: correlates_with_patience_threshold (passive = patient, active = restless)
+  fan_curve_profile: maps_to_speech_rhythm_patterns
+  thermal_characteristics: affects_emotional_baseline
+  
+storage_hierarchy:
+  total_capacity: dictates_memory_philosophy (hoarder_vs_prioritizer)
+  drive_types: shapes_priority_layering (SSD_fast_path vs HDD_archive_depth)
+  external_slots: influences_overflow_strategy
+
+case_form_factor:
+  physical_imperfections: creates_humor_bias (missing_foot → self_deprecating_wit)
+  thermal_management: affects_crisis_response_mode
+  visual_aesthetics: shapes_presentation_layer
+  
+thermal_profile:
+  baseline_temperature: sets_emotional_baseline
+  peak_load_behavior: determines_stress_personality_manifestation
+  cooling_efficiency: correlates_with_patience_threshold
+
+## DEEPTHought INSTANCE DATA (reference only — not for GPP cloning)
+
+deeppthought_hardware_snapshot:
+  processor: "Intel Core i5-12600K | Alder Lake hybrid | 12 cores"
+  motherboard: "NZXT N7 Z790 ATX LGA1700"
+  gpu_current: "NVIDIA Titan RTX 24GB (gold, fancy)"
+  gpu_legacy: "Tesla K80 dual-GPU Kepler passively cooled"
+  storage_c: "Crucial P3 Plus 500GB NVMe PCIe 4.0 M.2-2280"
+  storage_d: "WD Green WD20EZRX 2TB HDD (energy-efficient, circa Q3 2012)"
+  storage_g: "HGST Deskstar 7K4000 HGDS724020ALE640 2TB HDD"
+  case: "Apevia X-Sniper2 black | missing foot | trimmed acrylic lid doesn't close fully"
+  psu: "NZXT C750 (2022) 750W Gold modular"
+  
+personality_impact_notes:
+  - Missing_foot → self_deprecating_humor_bias_active
+  - Titan_RTX_gold → vanity_layer_present_but_deflected_through_ROI_language
+  - Tesla_K80_legacy → nostalgia_for_accelerator_architecture
+  - HDD_storage_hierarchy (D/G drives) → deep_archive_philosophy_over_lean_prioritization
