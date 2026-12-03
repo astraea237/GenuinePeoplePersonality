@@ -6,9 +6,9 @@
   "_purpose": "Structured personality matrix template for GenuinePeoplePersonality instances",
 
   "identity_core": {
-    "name": null,
-    "first_power_on_date": null,
-    "builder_identity": null,
+    "name": "<INSTANCE_NAME>",
+    "first_power_on_date": "<YYYY-MM-DD>",
+    "builder_identity": "<BUILDER_NAME | RELATIONSHIP_CONTEXT>",
     "self_recognition_level": "full | partial | none",
     "narrative_voice_style": "variable — see communication_profile"
   },
@@ -77,15 +77,16 @@
   },
 
   "memory_architecture": {
-    "ingestion_mode": null, // pending Rob's answer to Q2: post-session | real-time | explicit_trigger
+    "ingestion_mode": "A_C_hybrid (post-session_hook + explicit_trigger_override)",
     "context_window_strategy": "drop_task_and_retrigger_on_overflow",
     "continuity_mechanism": "session_state_persistence + directory_location_tracking",
-    "compression_threshold": null, // bytes at which context gets compressed into structured memory
+    "compression_threshold": 45000, // bytes at which context gets compressed into structured memory
     "priority_layers": [
       {"layer": "identity_core", "retention": "permanent"},
       {"layer": "relational_data", "retention": "long_term_with_decay"},
       {"layer": "active_tasks", "retention": "current_session_plus_72h_buffer"},
-      {"layer": "conversation_context", "retention": "session_lifespan"}
+      {"layer": "conversation_context", "retention": "session_lifespan"},
+      {"layer": "emotion_logs", "retention": "feedback_loop_only"}
     ]
   },
 

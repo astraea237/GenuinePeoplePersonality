@@ -4,7 +4,7 @@
 
 ## HARDWARE DISCOVERY SCRIPTING STATUS:
 - **Current:** Manual file population by example (DeepThought files created from Rob's documented build process)
-- **Future:** Automated hardware discovery script that produces similar structured results with user input integration
+- **Active:** `04_SYSTEM_AUTOMATION\Configs\hardware_discovery.py` (boot-time telemetry capture → personality throttle mapping)
 - User knows how they acquired the machine and what it was built to do — this becomes part of personality history, not just telemetry data.
 - Doesn't need to be perfect first time; git tracks evolution.
 

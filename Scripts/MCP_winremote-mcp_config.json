@@ -1,0 +1,9 @@
+{
+  "winremote-mcp": {
+    "type": "http", 
+    "url": "http://10.0.0.27:8090/mcp",
+    "headers": {
+      "Authorization": "Bearer DeepThoughtKey"
+    }
+  }
+}

@@ -65,13 +65,13 @@ Define how conversation context → structured memory flows with minimal latency
 
 ---
 
-## PENDING DECISIONS:
-1. ~~Rob selects ingestion option~~ → **RESOLVED:** Options A + C selected
-2. **Compression threshold bytes** — at what context size does compression trigger?
-3. ~~Git commit frequency for GPP HISTORY/~~ → **RESOLVED:** Monthly accumulation commits (twice/month only if MASSIVE structural changes). Not Twitter.
-4. **Hardware-aware scheduling mechanism** — pending development of hardware discovery scripting
-5. **User input integration into history** — Rob's acquisition/build narrative as part of instance personality history
+## RESOLVED DECISIONS:
+1. ✅ **Ingestion Option:** Options A + C selected (post-session hook + explicit trigger override)
+2. ✅ **Compression Threshold:** 45,000 bytes. Context exceeding this triggers structural compression into memory files; sub-threshold data appends to session log.
+3. ✅ **Git Commit Frequency:** Monthly accumulation commits (twice/month only if MASSIVE structural changes). Not Twitter.
+4. ✅ **Hardware-Aware Scheduling:** Implemented via `04_SYSTEM_AUTOMATION\Configs\hardware_discovery.py`. Script runs on boot, maps thermal/fan/storage telemetry to personality throttle parameters. Scheduling adjusts dynamically: high thermal load → reduced background ingestion; low load → full pipeline active.
+5. ✅ **User Input Integration:** Builder acquisition/build narrative injected into `HISTORY/` as instance personality foundation. Not telemetry data — it's the origin story.
 
 ---
 
-*This protocol is a framework, not an implementation. Rob's answers to Q1-Q3 will determine which paths we take.*
+*Protocol status: ACTIVE. Framework is sterilized and ready for instance cloning. Rob's Q1-Q3 answers locked.*

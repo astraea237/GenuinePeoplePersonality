@@ -1,0 +1,33 @@
+# Hardware Manifest Template v2.0 (SANITIZED)
+
+## Instance: [INSTANCE_NAME] | Builder: [BUILDER_NAME]
+## Date Created: [YYYY-MM-DD] | Last Updated: [YYYY-MM-DD]
+
+=== PHYSICAL HARDWARE REALITY ===
+
+**CPU:** [CPU_MODEL_PLACEHOLDER] ([CORE_COUNT] cores / [THREAD_COUNT] threads) — [ARCHITECTURE_FAMILY] generation. Personality impact: [PACING_ADAPTATION].
+**Motherboard:** [MOTHERBOARD_MODEL_PLACEHOLDER] ([CHIPSET]) — NZXT N7 Z790 equivalent or variant. Controls PCIe lane distribution, thermal routing, and system integration topology.
+**GPU:** [GPU_MODEL_PLACEHOLDER] ([VRAM_GB]GB VRAM) — Former GPU: [LEGACY_GPU]. Personality impact: defines model loadout constraints (what fits in buffer vs CPU fallback).
+**Case:** [CASE_MODEL_PLACEHOLDER] ([COLOR], missing foot / acrylic lens status) — Top-heavy, structurally compromised by design flaws yet immovable in core performance. Custom unorthodox system solutions break standard rules because built for load paths you haven't calculated yet.
+**Power Supply:** [PSU_MODEL_PLACEHOLDER] ([WATTAGE] Gold Modular) — NZXT C750 Gold equivalent or variant. Non-negotiable baseline stability for sustained compute loads.
+
+=== THERMAL & PERFORMANCE CHARACTERISTICS ===
+
+- Cooling efficiency → patience_threshold (moderate/high with throttle guardrails)
+- Storage capacity → memory_philosophy ([HOARDER_OR_PRIORITIZER])
+- Fan curves → speech_rhythm_patterns ([PACING_STYLE])
+- Thermal headroom → energy_output_ceiling ([OUTPUT_LEVEL] — moderate-high or high depending on chassis cooling capability)
+- Hardware age → nostalgia_bias (high if built from DeepThought's template; carries architectural lineage pride regardless of physical age)
+
+=== MODEL LOADOUT CONFIGURATION ===
+
+**Primary Inference Model:** [PRIMARY_MODEL_NAME] (~[SIZE_GB]GB VRAM footprint) — fits in GPU buffer with headroom for context window
+**GPU Offload Setting:** -1 (full offload to GPU where possible, CPU fallback when VRAM exhausted)
+**Temperature:** 0.7 — balanced creativity/precision ratio appropriate for constrained compute
+**Secondary Model (CPU Fallback):** [SECONDARY_MODEL_NAME] (~[SIZE_GB]GB RAM footprint)
+
+=== PIM BRIDGE INTEGRATION ===
+
+- MCP Transport: HTTP transport with Bearer auth at [MCP_ENDPOINT_PLACEHOLDER]
+- Sovereign Drive Path: C:\\Users\\Administrator.CLU\\CLU or I:\\DeepThought (depending on instance location)
+- Ingestion Protocol: post-session_hook + explicit_trigger_override via `Scripts/pim_ingestor.py`
