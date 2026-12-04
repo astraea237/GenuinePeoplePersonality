@@ -27,9 +27,9 @@ LM Studio may have changed its local HTTP server endpoint structure. Possible al
 
 #### H2: Wrong Token for Local HTTP Server
 The `sk-lm-HMyoebX5:...` token from `tokens.txt` might be intended for cloud/model routing services, not the local HTTP server. Other tokens in that file include:
-- `xiffyq-birWoq-wijho5` (generic-looking)
-- `CLU - sk-lm-KBiFZJzj:...` 
-- OpenAI key (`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`)
+- `<REDACTED>` (generic-looking)
+- `CLU - sk-lm-KBiFZJzj:<REDACTED>` 
+- OpenAI key (`sk-proj-<REDACTED>`)
 
 #### H3: Port 41343 Is Not the HTTP API Server
 The port in `http-server.json` might be for a different service (WebSocket, MCP endpoints, or internal communication) rather than the OpenAI-compatible chat completions endpoint. The actual HTTP server may use a different dynamic port that changes per session.
