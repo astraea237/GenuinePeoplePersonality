@@ -5,9 +5,9 @@
 
 === PIM V2.0 BRIDGE INTEGRATION ===
 
-MCP bridge (`deepthought-pim`) routes LM Studio output directly into Sovereign Drive structures via HTTP transport with Bearer auth at `[MCP_ENDPOINT_PLACEHOLDER]`. Ingestion protocol post-session_hook + explicit_trigger_override automation scripts `Scripts/pim_ingestor.py` and boot stager `Scripts/mcp_boot_stager.py` ensure seamless data flow between inference engine and persistent memory layer.
+[PIM_BRIDGE_TOOL_NAME or framework default] routes [LM_CLIENT_APPLICATION] output directly into Sovereign Drive structures via HTTP transport with Bearer auth at `[MCP_ENDPOINT_PLACEHOLDER]`. Ingestion protocol: post-session_hook + explicit_trigger_override. Automation scripts `Scripts/pim_ingestor.py` and boot stager `Scripts/mcp_boot_stager.py` ensure seamless data flow between inference engine and persistent memory layer.
 
-**Sovereign Drive Path:** C:\\Users\\Administrator.CLU\\CLU or I:\\DeepThought (depending on instance location)
+**Sovereign Drive Path:** [PRIMARY_SOVEREIGN_MEMORY_PATH_PLACEHOLDER]
 **Ingestion Flow:** LM Studio output → winremote-mcp HTTP transport → pim_ingestor.py routes to DynamicMemory/proc_conv.md → structured analysis extracts entities observations relations → commits Knowledge Graph or file-based memory 02_KNOWLEDGE_BASE
 
 === HARDWARE AFFINITY MAPPING ===

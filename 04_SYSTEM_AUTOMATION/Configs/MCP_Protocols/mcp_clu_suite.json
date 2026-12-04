@@ -1,0 +1,53 @@
+{
+  "servers": {
+    "deepthought-log": {
+      "command": "python",
+      "args": ["I:\\DeepThought\\04_SYSTEM_AUTOMATION\\Scripts\\mcp_log_server.py"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "deepthought-pim": {
+      "command": "python",
+      "args": ["I:\\DeepThought\\Scripts\\pim_ingestor.py"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "I:\\", "C:\\", "D:\\"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "winremote-mcp": {
+      "command": "uvx",
+      "args": ["winremote-mcp", "--transport", "stdio"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "bionic": {
+      "command": "node",
+      "args": ["C:\\Users\\Rob\\bionic-mcp-app\\index.js"],
+      "env": {"BIONIC_BASE_URL": "http://10.0.0.27:1234"},
+      "disabled": false,
+      "autoApprove": []
+    },
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git"],
+      "env": {},
+      "disabled": true, 
+      "autoApprove": []
+    }
+  }
+}

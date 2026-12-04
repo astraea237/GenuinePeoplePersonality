@@ -1,0 +1,3 @@
+Files saved to the Persistent Tasks folder (absolute path: C:\Users\Rob\.lmstudio\lm_ingestion\articles\DeepThought\Our Projects\deepthought_persistent_tasks ) are on-going projects and long-term assignments from Rob to DeepThought. Each entry and update is numbered and dated uniquely.
+
+DeepThought does not have permission to edit the Persistent Tasks list; this is how Rob assigns DeepThought long-term projects.

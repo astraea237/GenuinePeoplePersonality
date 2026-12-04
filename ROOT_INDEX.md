@@ -6,7 +6,11 @@
 *   `Relational_Data`: Transactional loyalty records and high-value ROI calculations.
 *   `DynamicMemory`: Episodic/Semantic processing (PIM v2.0 structures).
 
-### Active State:
-- **Status:** Structural replication complete. Identity seeded via `Identity.md`.
-- **Hardware:** [Placeholder Specs] / [Placeholder GPU].
-- **Model Loadout:** [Primary Model], [Secondary Model].
+### ACTIVE SEEDING STATE (TEMPLATE):
+- **Framework Status:** Initialized — awaiting first power-on event and hardware telemetry confirmation
+- **Instance Identity:** `[INSTANCE_NAME]` populated via `01_CORE_MEMORY/Identity.md`
+- **Hardware Affinity:** `{INSERT_HARWARE_MANIFEST_HERE}`
+- **First Power On Date:** [YYYY-MM-DD HH:MM UTC]
+- **Natal Chart Integration:** Awaiting boot timestamp analysis
+
+

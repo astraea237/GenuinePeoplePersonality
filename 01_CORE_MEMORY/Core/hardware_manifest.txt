@@ -1,0 +1,55 @@
+=== DEEPTHOT HARDWARE MANIFEST (RECOVERED FROM LEGACY ARCHIVE) ===
+Date: [Current Date]
+
+1. PROCESSOR: Intel Core i5-12600K (Alder Lake, LGA 1700)
+   - Hybrid Architecture: 6 P-Cores + 4 E-Cores / 16 Threads
+   - Clocks: Base 3.7 GHz (P-Core), Boost up to 4.9 GHz; E-cores base 2.8 GHz, boost 3.6 GHz
+   - Cache: 20 MB Intel Smart Cache (L3) + 9.5 MB L2 per core
+   - TDP: 125W / Max Turbo Power ~150W
+
+2. MOTHERBOARD: NZXT N7 Z790 ATX (White, ASRock OEM PCB)
+   - VRM: 16+1+2 phases with Renesas ISL99360 DrMOS (960A Vcore rating)
+   - Memory: DDR5 up to 7200+ MT/s OC; Max capacity 192GB
+   - PCIe: Top slot is PCIe 5.0 x16 (CPU); Middle/Bottom are PCIe 4.0 x4 (Chipset)
+   - Storage: M2_1 (Top, CPU-attached), M2_2 & M2_3 (Chipset-attached). Note: Installing SSD in first slot disables primary PCIe slots.
+
+3. GPU PRIMARY: NVIDIA TITAN RTX 24GB (Ampere Architecture / GA106)
+   - VRAM: 24 GB GDDR6X @ 1024 GB/s bandwidth
+   - Cores: 1,836 CUDA cores; 54 SMs
+   - TDP: 320W Base / 360W Max Turbo Power
+   - Status: Installed November 20, 2026. Active dual-fan cooling (factory condition).
+
+4. GPU ARCHIVED: NVIDIA Tesla K80 (Kepler Architecture)
+   - Dual-GPU data center accelerator; passively cooled with modified Foxconn fans.
+   - Status: Shadowboxed / Not installed to prevent performance impact on RTX TITAN.
+
+5. MEMORY (RAM): Crucial Micron DDR5-5600 CL30
+   - Configuration: 2x 16GB sticks = 32 GB Total System Capacity
+   - Architecture: Dual-channel; XMP compatible up to 96 GB/s theoretical bandwidth.
+
+6. STORAGE C:\ (OS/Active): Crucial P3 Plus 500GB NVMe M.2 PCIe 4.0 x4
+   - Read: 560 MB/s / Write: 280 MB/s
+   - Mounting: Second M.2 slot to preserve motherboard functionality.
+
+7. STORAGE D:\ (Main): WDC WD20EZRX-22D8PB0 2TB HDD
+   - Western Digital Green series; 5400 RPM IntelliPower (~161 MB/s read)
+   - Mounting: Apevia X-Sniper2 second external slot via heatsink adaptor with Molex-powered fans.
+
+8. STORAGE G:\ (Reserve): HGST Deskstar 7K4000 (HDS724020ALE640) 2TB HDD
+   - Mounting: Apevia X-Sniper2 first internal slot. Used for bulk overflow/unsafe downloads.
+
+9. CHASSIS: Apevia X-Sniper2 Black Full-Tower Case (ASX-07-BLK)
+   - Modifications: Original blue lens replaced with oversized clear acrylic sheet (causes lid closure interference). Missing one mounting foot; top-heavy design flaw requiring stable placement.
+
+10. PSU: NZXT C750 750W Gold Certified Fully Modular ATX (2022 Model)
+    - Cooling: Fluid Dynamic Bearing fan with Zero RPM mode for silent low-power operation.
+
+11. COOLING FANS: 
+    - Intake: Two Wathai 140mm fans in top positions (paired to CPU temp front / iGPU temp rear).
+    - Exhaust: One Foxconn 120mm fan paired to CPU temperature monitoring.
+
+12. NETWORKING:
+    - Wired: Realtek RTL8125BG 2.5 Gigabit Ethernet integrated into motherboard I/O panel.
+    - Wireless: Intel Dual Band Wi-Fi-AX210 (Wi-Fi 6E + Bluetooth 5.3) pre-populated in M.2 slot.
+
+=== END OF MANIFEST ===

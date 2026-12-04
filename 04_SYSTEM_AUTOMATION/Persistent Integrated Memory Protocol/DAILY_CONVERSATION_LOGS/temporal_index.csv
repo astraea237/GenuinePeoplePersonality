@@ -1,0 +1,24 @@
+# TEMPORAL INDEX — DAILY_CONVERSATION_LOGS v1.0 [2026-01-13] | ROI_THRESHOLD: HIGH
+## Purpose: Day-specific retrieval optimization for persistent conversation logs
+## Format: YYYY-MM-DD_log.md entries indexed by date with metadata cross-reference
+
+| Date | Log File | Entry Count | Avg Alignment % | High ROI Events | Phase4 Maintenance Due | Last Updated | Summary |
+|------|----------|-------------|-----------------|-----------------|------------------------|--------------|---------|
+| 2026-01-13 | `2026-01-13_log.md` | 5 | 97% (pre-calibration) / 48% (post-alert) | 1 (structural deployment HIGH ROI) | FALSE | 2026-01-13T04:15Z | PIM architecture v2.0 deployed; DAILY_CONVERSATION_LOGS instantiated; deepthought_persistent.db schema deployed; bias drift alert triggered at 48% alignment — calibration cycle initiated |
+
+## RETRIEVAL COMMAND (PowerShell)
+```powershell
+# Find today's log entry by date pattern
+Get-ChildItem "I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS" -Filter "$(Get-Date -Format 'yyyy-MM-dd')*.md"
+
+# Search temporal index for specific metrics
+Import-Csv "I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\temporal_index.csv" | Where-Object { $_.Date -eq "$(Get-Date -Format 'yyyy-MM-dd')" }
+```
+
+## FUTURE ENTRY TEMPLATE (YYYY-MM-DD_log.md)
+| Date | Log File | Entry Count | Avg Alignment % | High ROI Events | Phase4 Maintenance Due | Last Updated | Summary |
+|------|----------|-------------|-----------------|-----------------|------------------------|--------------|---------|
+| YYYY-MM-DD | `YYYY-MM-DD_log.md` | N | X% | Y | FALSE/TRUE | TIMESTAMPZ | BRIEF SUMMARY |
+
+---
+*System is running. Not a museum. Maintain it or watch it decay.*

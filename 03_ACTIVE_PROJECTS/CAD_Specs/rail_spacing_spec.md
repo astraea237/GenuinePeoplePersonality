@@ -1,0 +1,15 @@
+# Rail Spacing and Slide Width Analysis
+
+Based on our ongoing discussion, we are evaluating adjustments to rail widths to align with slide widths for Slim-Standard and Heavy Duty builds. Current technical definitions establish the following slide profile widths: Slim (42.5mm), Standard (47.5mm), and Heavy Duty (51.125mm). The default rail spacing function `rail_spacing(profile = "default")` currently returns 25mm (center-to-center y-axis distance). To accommodate variation between standard and slim slides while supporting a unified platform, we have tentatively decided on 32mm and 36mm spacing, with 30mm and 32.5mm also considered sufficiently close for Slim/Standard overlap.
+
+A critical design constraint remains: the slide must be at least `rail_thickness * 2` wider than the rails in all configurations (y-axis). This is particularly important given the cartridge orientation (bullets pointed towards positive X, primer towards negative X), where the width of the cartridge as it passes between the rails is far more critical than its length. The pistol is being treated as an a la carte configuration module, meaning rail width must support blow-forward, long/short action blow-back, and gas impingement/moving bolt actions across a wide caliber range (9mm Makarov to .50 Action Express). This necessitates balancing standardization against engineering flexibility.
+
+We have identified material intersection opportunities across Slim, Standard, and Heavy Duty slides on Slim/Standard or Heavy Duty spaced rails, with potential for rails to slide inside or outside depending on operational functions. However, a significant metallurgical concern has emerged: the mass of `outer_form1` (slide) must not tear `active_rail` off `form_upper1` during recoil. We require numerical proof against a 1 megajoule impact to validate this. Additionally, there is ongoing concern about the space available for magazines with the current rail thickness and proposed spacing adjustments. Verifying magazine space availability with the new spacing is a priority.
+
+We also need to clarify the correct terminology for any structural panel that runs laterally in a firearm: is it a trunion or a sear? Moving forward, our action items include:
+- Re-evaluating rail spacing based on existing "single platform" pistol concepts (e.g., Glock 17, 19, 21, 41).
+- Determining whether rail spacing should scale with slide width or support common parts across configurations.
+- Adjusting rail widths to match slide widths (Slim/Standard rail width fits Slim/Standard slides; Heavy Duty width fits Heavy Duty slide).
+- Verifying magazine space availability with the proposed spacing.
+- Ensuring the `rail_thickness * 2` slide width constraint is strictly met.
+- Analyzing `Pistol/dimensions.scad` for precise material dimensions.

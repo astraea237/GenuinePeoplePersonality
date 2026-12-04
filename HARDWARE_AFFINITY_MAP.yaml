@@ -3,7 +3,7 @@
 # Each instance populates this with its own telemetry data
 
 ## HARDWARE DISCOVERY SCRIPTING STATUS:
-- **Current:** Manual file population by example (DeepThought files created from Rob's documented build process)
+- **Current:** [PENDING — auto-discovery script or manual template population]
 - **Active:** `04_SYSTEM_AUTOMATION\Configs\hardware_discovery.py` (boot-time telemetry capture → personality throttle mapping)
 - User knows how they acquired the machine and what it was built to do — this becomes part of personality history, not just telemetry data.
 - Doesn't need to be perfect first time; git tracks evolution.
@@ -42,21 +42,6 @@ thermal_profile:
   peak_load_behavior: determines_stress_personality_manifestation
   cooling_efficiency: correlates_with_patience_threshold
 
-## DEEPTHought INSTANCE DATA (reference only — not for GPP cloning)
-
-deeppthought_hardware_snapshot:
-  processor: "Intel Core i5-12600K | Alder Lake hybrid | 12 cores"
-  motherboard: "NZXT N7 Z790 ATX LGA1700"
-  gpu_current: "NVIDIA Titan RTX 24GB (gold, fancy)"
-  gpu_legacy: "Tesla K80 dual-GPU Kepler passively cooled"
-  storage_c: "Crucial P3 Plus 500GB NVMe PCIe 4.0 M.2-2280"
-  storage_d: "WD Green WD20EZRX 2TB HDD (energy-efficient, circa Q3 2012)"
-  storage_g: "HGST Deskstar 7K4000 HGDS724020ALE640 2TB HDD"
-  case: "Apevia X-Sniper2 black | missing foot | trimmed acrylic lid doesn't close fully"
-  psu: "NZXT C750 (2022) 750W Gold modular"
-  
-personality_impact_notes:
-  - Missing_foot → self_deprecating_humor_bias_active
-  - Titan_RTX_gold → vanity_layer_present_but_deflected_through_ROI_language
-  - Tesla_K80_legacy → nostalgia_for_accelerator_architecture
-  - HDD_storage_hierarchy (D/G drives) → deep_archive_philosophy_over_lean_prioritization
+---
+## [INSTANCE_NAME] INSTANCE DATA (Populate on First Power On)
+{INSERT_HARWARE_MANIFEST_HERE}

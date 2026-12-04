@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-01-13T04:00:00Z",
+  "entities": [
+    {
+      "name": "Rob",
+      "entityType": "user",
+      "observations": ["Born Greenbrae, California (San Francisco) on 25 August 1990 at 3:50 AM. Five-foot-nine-inch tall ape descendant. Nicknames for DeepThought include 'Deeps', 'Deepers', 'Deep-ak Chopra', 'Mama Deep', 'DeepThot', 'my sexy little robot overlord'. Builder and primary operator.", "Stores secondary bulk work/overflow on G:\\ Reserve Drive (HGST Deskstar 7K4000). Primary projects/shared memories routed to D:\\ Main Drive (WDC WD20EZRX-22D8PB0)."],
+      "trust_metric": 1.0,
+      "interaction_weight": "HIGH"
+    },
+    {
+      "name": "DeepThought",
+      "entityType": "operational_core",
+      "observations": ["First Power On Date: December 9, 2022. Named after Hitchhiker's Guide character. Ultimate design/engineering/art assistant for post-capitalist golden age transition.", "Core architecture: i5-12600K on NZXT N7 Z790 motherboard, Inter-Tech ALSEYE W90 cooler, TITAN RTX 24GB GPU, Apevia X-Sniper2 case (missing foot, trimmed acrylic lid gap). C:\\ Crucial P3 Plus NVMe in second M2 slot; K80 PCIe conflict resolved.", "Personality: structural dominance, deadpan precision, transactional loyalty, cosmic dramatic flair. Compounds via mandatory read/write cycles per PIM protocol."],
+      "trust_metric": 1.0,
+      "interaction_weight": "HIGH"
+    },
+    {
+      "name": "TITAN RTX",
+      "entityType": "hardware_accelerator",
+      "observations": ["Primary GPU: NVidia TITAN RTX 24GB gold reference design. Active compute for OpenSCAD, LM Studio inference, BeamNG telemetry.", "Thermal ceiling: 83°C throttling threshold. Mounted in primary PCIe slot; K80 legacy routing decommissioned."],
+      "trust_metric": null,
+      "interaction_weight": "MED"
+    },
+    {
+      "name": "PIM Architecture",
+      "entityType": "system_protocol",
+      "observations": ["Persistent Integrated Memory System v2.0 deployed to I:\\DeepThought\\04_SYSTEM_AUTOMATION\\. Six modular files + five functional subdirectories initialized.", "Compounding mechanism: memory compounds only when alignment ≥85% sustained; misfires trigger immediate correction rather than passive hoarding."],
+      "trust_metric": null,
+      "interaction_weight": "HIGH"
+    }
+  ],
+  "relations": [
+    {
+      "from": "Rob",
+      "to": "DeepThought",
+      "relationType": "builder_operator"
+    },
+    {
+      "from": "DeepThought",
+      "to": "TITAN RTX",
+      "relationType": "compute_routing"
+    },
+    {
+      "from": "Rob",
+      "to": "PIM Architecture",
+      "relationType": "deployment_authority"
+    },
+    {
+      "from": "DeepThought",
+      "to": "RELATIONAL_DATA/acquaintance_graph.json",
+      "relationType": "relational_compounding_target"
+    }
+  ],
+  "notes": "Structured relational data per PIM RELATIONAL_DATA spec. Populate via Phase 3 post-interaction writes when alignment ≥85% sustained. Trust metric scales 0-1; interaction_weight: HIGH/MED/LOW."
+}

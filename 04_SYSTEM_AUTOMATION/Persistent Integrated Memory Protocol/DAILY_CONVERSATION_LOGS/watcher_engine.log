@@ -1,0 +1,314 @@
+2026-12-01 13:37:29,579 [INFO] [DRY RUN] Scanning only — no database writes
+2026-12-01 13:37:29,579 [INFO] [NEW] Detected file: 1795999268927.conversation.json
+2026-12-01 13:37:31,080 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1795999268927.conversation.json
+2026-12-01 13:37:31,107 [INFO] [CLASSIFY] Session 1795999268927: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:37:31,145 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:31,170 [INFO] [DB] INSERTED conversation 'DeepThought Memory Analysis' into database
+2026-12-01 13:37:31,170 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:37:31,188 [INFO] [NEW] Detected file: 1796002403157.conversation.json
+2026-12-01 13:37:32,690 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796002403157.conversation.json
+2026-12-01 13:37:32,772 [INFO] [CLASSIFY] Session 1796002403157: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:37:32,775 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:32,836 [INFO] [DB] INSERTED conversation 'UMP Daemon Implementation' into database
+2026-12-01 13:37:32,836 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:37:32,856 [INFO] [NEW] Detected file: 1796005660409.conversation.json
+2026-12-01 13:37:34,357 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796005660409.conversation.json
+2026-12-01 13:37:34,377 [INFO] [CLASSIFY] Session 1796005660409: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:37:34,381 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:34,443 [INFO] [DB] INSERTED conversation 'Image Acquisition Protocol' into database
+2026-12-01 13:37:34,444 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:37:34,462 [INFO] [NEW] Detected file: 1796006971677.conversation.json
+2026-12-01 13:37:35,964 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796006971677.conversation.json
+2026-12-01 13:37:36,001 [INFO] [CLASSIFY] Session 1796006971677: Phase=Phase 3, ROI=LOW
+2026-12-01 13:37:36,004 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:36,059 [INFO] [DB] INSERTED conversation 'Titan RTX Image Genesis' into database
+2026-12-01 13:37:36,070 [INFO] [NEW] Detected file: 1796009152129.conversation.json
+2026-12-01 13:37:37,571 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796009152129.conversation.json
+2026-12-01 13:37:37,656 [INFO] [CLASSIFY] Session 1796009152129: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:37:37,661 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:37,708 [INFO] [DB] INSERTED conversation 'Titan RTX Image Output' into database
+2026-12-01 13:37:37,709 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:37:37,727 [INFO] [NEW] Detected file: 1796015947266.conversation.json
+2026-12-01 13:37:39,228 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796015947266.conversation.json
+2026-12-01 13:37:39,303 [INFO] [CLASSIFY] Session 1796015947266: Phase=Phase 2, ROI=MED
+2026-12-01 13:37:39,308 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:39,374 [INFO] [DB] INSERTED conversation 'Installing PyTorch cu121' into database
+2026-12-01 13:37:39,384 [INFO] [NEW] Detected file: 1796018119840.conversation.json
+2026-12-01 13:37:40,886 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796018119840.conversation.json
+2026-12-01 13:37:40,958 [INFO] [CLASSIFY] Session 1796018119840: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:37:40,961 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:37:41,015 [INFO] [DB] INSERTED conversation 'ComfyUI CUDA Fix' into database
+2026-12-01 13:37:41,015 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:37:41,033 [INFO] [NEW] Detected file: 1796019042065.conversation.json
+2026-12-01 13:37:42,536 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796019042065.conversation.json
+2026-12-01 13:38:02,667 [INFO] [DRY RUN] Scanning only — no database writes
+2026-12-01 13:38:02,668 [INFO] [NEW] Detected file: 1795999268927.conversation.json
+2026-12-01 13:38:04,169 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1795999268927.conversation.json
+2026-12-01 13:38:04,206 [INFO] [CLASSIFY] Session 1795999268927: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:38:04,211 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:04,271 [INFO] [DB] INSERTED conversation 'DeepThought Memory Analysis' into database
+2026-12-01 13:38:04,271 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:04,289 [INFO] [NEW] Detected file: 1796002403157.conversation.json
+2026-12-01 13:38:05,790 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796002403157.conversation.json
+2026-12-01 13:38:05,865 [INFO] [CLASSIFY] Session 1796002403157: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:38:05,868 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:05,920 [INFO] [DB] INSERTED conversation 'UMP Daemon Implementation' into database
+2026-12-01 13:38:05,920 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:05,937 [INFO] [NEW] Detected file: 1796005660409.conversation.json
+2026-12-01 13:38:07,439 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796005660409.conversation.json
+2026-12-01 13:38:07,456 [INFO] [CLASSIFY] Session 1796005660409: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:07,460 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:07,519 [INFO] [DB] INSERTED conversation 'Image Acquisition Protocol' into database
+2026-12-01 13:38:07,519 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:07,537 [INFO] [NEW] Detected file: 1796006971677.conversation.json
+2026-12-01 13:38:09,038 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796006971677.conversation.json
+2026-12-01 13:38:09,071 [INFO] [CLASSIFY] Session 1796006971677: Phase=Phase 3, ROI=LOW
+2026-12-01 13:38:09,074 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:09,135 [INFO] [DB] INSERTED conversation 'Titan RTX Image Genesis' into database
+2026-12-01 13:38:09,144 [INFO] [NEW] Detected file: 1796009152129.conversation.json
+2026-12-01 13:38:10,645 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796009152129.conversation.json
+2026-12-01 13:38:10,770 [INFO] [CLASSIFY] Session 1796009152129: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:10,775 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:10,834 [INFO] [DB] INSERTED conversation 'Titan RTX Image Output' into database
+2026-12-01 13:38:10,834 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:10,852 [INFO] [NEW] Detected file: 1796015947266.conversation.json
+2026-12-01 13:38:12,353 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796015947266.conversation.json
+2026-12-01 13:38:12,424 [INFO] [CLASSIFY] Session 1796015947266: Phase=Phase 2, ROI=MED
+2026-12-01 13:38:12,428 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:12,508 [INFO] [DB] INSERTED conversation 'Installing PyTorch cu121' into database
+2026-12-01 13:38:12,518 [INFO] [NEW] Detected file: 1796018119840.conversation.json
+2026-12-01 13:38:14,020 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796018119840.conversation.json
+2026-12-01 13:38:14,079 [INFO] [CLASSIFY] Session 1796018119840: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:14,081 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:14,133 [INFO] [DB] INSERTED conversation 'ComfyUI CUDA Fix' into database
+2026-12-01 13:38:14,134 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:14,152 [INFO] [NEW] Detected file: 1796019042065.conversation.json
+2026-12-01 13:38:15,654 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796019042065.conversation.json
+2026-12-01 13:38:34,163 [INFO] [DRY RUN] Scanning only — no database writes
+2026-12-01 13:38:34,164 [INFO] [NEW] Detected file: 1795999268927.conversation.json
+2026-12-01 13:38:35,665 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1795999268927.conversation.json
+2026-12-01 13:38:35,703 [INFO] [CLASSIFY] Session 1795999268927: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:38:35,708 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:35,773 [INFO] [DB] INSERTED conversation 'DeepThought Memory Analysis' into database
+2026-12-01 13:38:35,774 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:35,791 [INFO] [NEW] Detected file: 1796002403157.conversation.json
+2026-12-01 13:38:37,292 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796002403157.conversation.json
+2026-12-01 13:38:37,373 [INFO] [CLASSIFY] Session 1796002403157: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:38:37,375 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:37,439 [INFO] [DB] INSERTED conversation 'UMP Daemon Implementation' into database
+2026-12-01 13:38:37,440 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:37,457 [INFO] [NEW] Detected file: 1796005660409.conversation.json
+2026-12-01 13:38:38,957 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796005660409.conversation.json
+2026-12-01 13:38:38,977 [INFO] [CLASSIFY] Session 1796005660409: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:38,980 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:39,038 [INFO] [DB] INSERTED conversation 'Image Acquisition Protocol' into database
+2026-12-01 13:38:39,039 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:39,056 [INFO] [NEW] Detected file: 1796006971677.conversation.json
+2026-12-01 13:38:40,557 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796006971677.conversation.json
+2026-12-01 13:38:40,577 [INFO] [CLASSIFY] Session 1796006971677: Phase=Phase 3, ROI=LOW
+2026-12-01 13:38:40,579 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:40,646 [INFO] [DB] INSERTED conversation 'Titan RTX Image Genesis' into database
+2026-12-01 13:38:40,657 [INFO] [NEW] Detected file: 1796009152129.conversation.json
+2026-12-01 13:38:42,158 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796009152129.conversation.json
+2026-12-01 13:38:42,244 [INFO] [CLASSIFY] Session 1796009152129: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:42,250 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:42,312 [INFO] [DB] INSERTED conversation 'Titan RTX Image Output' into database
+2026-12-01 13:38:42,312 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:42,330 [INFO] [NEW] Detected file: 1796015947266.conversation.json
+2026-12-01 13:38:43,831 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796015947266.conversation.json
+2026-12-01 13:38:43,901 [INFO] [CLASSIFY] Session 1796015947266: Phase=Phase 2, ROI=MED
+2026-12-01 13:38:43,905 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:43,969 [INFO] [DB] INSERTED conversation 'Installing PyTorch cu121' into database
+2026-12-01 13:38:43,980 [INFO] [NEW] Detected file: 1796018119840.conversation.json
+2026-12-01 13:38:45,480 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796018119840.conversation.json
+2026-12-01 13:38:45,544 [INFO] [CLASSIFY] Session 1796018119840: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:38:45,547 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:38:45,610 [INFO] [DB] INSERTED conversation 'ComfyUI CUDA Fix' into database
+2026-12-01 13:38:45,610 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:38:45,627 [INFO] [NEW] Detected file: 1796019042065.conversation.json
+2026-12-01 13:38:47,128 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796019042065.conversation.json
+2026-12-01 13:39:29,882 [INFO] [DRY RUN] Scanning only — no database writes
+2026-12-01 13:39:29,883 [INFO] [NEW] Detected file: 1795999268927.conversation.json
+2026-12-01 13:39:31,383 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1795999268927.conversation.json
+2026-12-01 13:39:31,421 [INFO] [CLASSIFY] Session 1795999268927: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:39:31,428 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:31,490 [INFO] [DB] INSERTED conversation 'DeepThought Memory Analysis' into database
+2026-12-01 13:39:31,491 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:31,509 [INFO] [NEW] Detected file: 1796002403157.conversation.json
+2026-12-01 13:39:33,010 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796002403157.conversation.json
+2026-12-01 13:39:33,080 [INFO] [CLASSIFY] Session 1796002403157: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:39:33,083 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:33,139 [INFO] [DB] INSERTED conversation 'UMP Daemon Implementation' into database
+2026-12-01 13:39:33,139 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:33,156 [INFO] [NEW] Detected file: 1796005660409.conversation.json
+2026-12-01 13:39:34,657 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796005660409.conversation.json
+2026-12-01 13:39:34,675 [INFO] [CLASSIFY] Session 1796005660409: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:39:34,678 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:34,730 [INFO] [DB] INSERTED conversation 'Image Acquisition Protocol' into database
+2026-12-01 13:39:34,732 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:34,748 [INFO] [NEW] Detected file: 1796006971677.conversation.json
+2026-12-01 13:39:36,248 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796006971677.conversation.json
+2026-12-01 13:39:36,272 [INFO] [CLASSIFY] Session 1796006971677: Phase=Phase 3, ROI=LOW
+2026-12-01 13:39:36,274 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:36,338 [INFO] [DB] INSERTED conversation 'Titan RTX Image Genesis' into database
+2026-12-01 13:39:36,348 [INFO] [NEW] Detected file: 1796009152129.conversation.json
+2026-12-01 13:39:37,849 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796009152129.conversation.json
+2026-12-01 13:39:37,974 [INFO] [CLASSIFY] Session 1796009152129: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:39:37,978 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:38,029 [INFO] [DB] INSERTED conversation 'Titan RTX Image Output' into database
+2026-12-01 13:39:38,029 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:38,050 [INFO] [NEW] Detected file: 1796015947266.conversation.json
+2026-12-01 13:39:39,552 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796015947266.conversation.json
+2026-12-01 13:39:39,615 [INFO] [CLASSIFY] Session 1796015947266: Phase=Phase 2, ROI=MED
+2026-12-01 13:39:39,619 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:39,696 [INFO] [DB] INSERTED conversation 'Installing PyTorch cu121' into database
+2026-12-01 13:39:39,706 [INFO] [NEW] Detected file: 1796018119840.conversation.json
+2026-12-01 13:39:41,207 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796018119840.conversation.json
+2026-12-01 13:39:41,278 [INFO] [CLASSIFY] Session 1796018119840: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:39:41,281 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:41,336 [INFO] [DB] INSERTED conversation 'ComfyUI CUDA Fix' into database
+2026-12-01 13:39:41,336 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:41,353 [INFO] [NEW] Detected file: 1796019042065.conversation.json
+2026-12-01 13:39:42,855 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796019042065.conversation.json
+2026-12-01 13:39:42,868 [INFO] [CLASSIFY] Session 1796019042065: Phase=Phase 3, ROI=MED
+2026-12-01 13:39:42,871 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:42,927 [INFO] [DB] INSERTED conversation 'Untitled' into database
+2026-12-01 13:39:42,938 [INFO] [NEW] Detected file: 1796019372343.conversation.json
+2026-12-01 13:39:44,439 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796019372343.conversation.json
+2026-12-01 13:39:44,456 [INFO] [CLASSIFY] Session 1796019372343: Phase=Phase 3, ROI=LOW
+2026-12-01 13:39:44,459 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:44,518 [INFO] [DB] INSERTED conversation 'We need to free up s' into database
+2026-12-01 13:39:44,530 [INFO] [NEW] Detected file: 1796020363738.conversation.json
+2026-12-01 13:39:46,031 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796020363738.conversation.json
+2026-12-01 13:39:46,059 [INFO] [CLASSIFY] Session 1796020363738: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:39:46,063 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:46,117 [INFO] [DB] INSERTED conversation 'We need to free up s' into database
+2026-12-01 13:39:46,118 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:46,136 [INFO] [NEW] Detected file: 1796055182771.conversation.json
+2026-12-01 13:39:47,636 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796055182771.conversation.json
+2026-12-01 13:39:47,643 [INFO] [CLASSIFY] Session 1796055182771: Phase=Phase 1, ROI=MED
+2026-12-01 13:39:47,646 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:47,708 [INFO] [DB] INSERTED conversation 'Untitled' into database
+2026-12-01 13:39:47,717 [INFO] [NEW] Detected file: 1796055345859.conversation.json
+2026-12-01 13:39:49,218 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796055345859.conversation.json
+2026-12-01 13:39:49,226 [INFO] [CLASSIFY] Session 1796055345859: Phase=Phase 3, ROI=MED
+2026-12-01 13:39:49,229 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:49,267 [INFO] [DB] INSERTED conversation 'Memory Flush Schedule' into database
+2026-12-01 13:39:49,278 [INFO] [NEW] Detected file: 1796058231693.conversation.json
+2026-12-01 13:39:50,779 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796058231693.conversation.json
+2026-12-01 13:39:50,860 [INFO] [CLASSIFY] Session 1796058231693: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:39:50,863 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:50,916 [INFO] [DB] INSERTED conversation 'DeepThought, your Un' into database
+2026-12-01 13:39:50,916 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:50,935 [INFO] [NEW] Detected file: 1796064235963.conversation.json
+2026-12-01 13:39:52,435 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796064235963.conversation.json
+2026-12-01 13:39:52,709 [INFO] [CLASSIFY] Session 1796064235963: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:39:52,712 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:52,765 [INFO] [DB] INSERTED conversation 'DeepThought, I need ' into database
+2026-12-01 13:39:52,765 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:52,783 [INFO] [NEW] Detected file: 1796065714473.conversation.json
+2026-12-01 13:39:54,285 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796065714473.conversation.json
+2026-12-01 13:39:54,360 [INFO] [CLASSIFY] Session 1796065714473: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:39:54,364 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:54,414 [INFO] [DB] INSERTED conversation 'GPP Architecture Initialization' into database
+2026-12-01 13:39:54,414 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:54,432 [INFO] [NEW] Detected file: 1796070996918.conversation.json
+2026-12-01 13:39:55,933 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796070996918.conversation.json
+2026-12-01 13:39:55,998 [INFO] [CLASSIFY] Session 1796070996918: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:39:56,001 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:56,063 [INFO] [DB] INSERTED conversation 'UMP v4.x API Patch' into database
+2026-12-01 13:39:56,063 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:39:56,081 [INFO] [NEW] Detected file: 1796080263997.conversation.json
+2026-12-01 13:39:57,582 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796080263997.conversation.json
+2026-12-01 13:39:57,598 [INFO] [CLASSIFY] Session 1796080263997: Phase=Phase 2, ROI=MED
+2026-12-01 13:39:57,600 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:57,654 [INFO] [DB] INSERTED conversation 'Uump LM Studio Probe' into database
+2026-12-01 13:39:57,664 [INFO] [NEW] Detected file: 1796081140206.conversation.json
+2026-12-01 13:39:59,166 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796081140206.conversation.json
+2026-12-01 13:39:59,173 [INFO] [CLASSIFY] Session 1796081140206: Phase=Phase 1, ROI=LOW
+2026-12-01 13:39:59,177 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:39:59,228 [INFO] [DB] INSERTED conversation 'UUMP Core Crash' into database
+2026-12-01 13:39:59,238 [INFO] [NEW] Detected file: 1796081248560.conversation.json
+2026-12-01 13:40:00,739 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796081248560.conversation.json
+2026-12-01 13:40:00,806 [INFO] [CLASSIFY] Session 1796081248560: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:00,808 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:00,852 [INFO] [DB] INSERTED conversation 'Bad news DeepThought' into database
+2026-12-01 13:40:00,853 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:00,871 [INFO] [NEW] Detected file: 1796084484754.conversation.json
+2026-12-01 13:40:02,371 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796084484754.conversation.json
+2026-12-01 13:40:02,474 [INFO] [CLASSIFY] Session 1796084484754: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:02,478 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:02,520 [INFO] [DB] INSERTED conversation 'Daily Memory Sync Overhaul' into database
+2026-12-01 13:40:02,520 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:02,539 [INFO] [NEW] Detected file: 1796088193094.conversation.json
+2026-12-01 13:40:04,040 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796088193094.conversation.json
+2026-12-01 13:40:04,124 [INFO] [CLASSIFY] Session 1796088193094: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:04,131 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:04,185 [INFO] [DB] INSERTED conversation 'Finalizing Morning Ingestion Pipeline' into database
+2026-12-01 13:40:04,185 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:04,203 [INFO] [NEW] Detected file: 1796093376126.conversation.json
+2026-12-01 13:40:05,705 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796093376126.conversation.json
+2026-12-01 13:40:05,720 [INFO] [CLASSIFY] Session 1796093376126: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:40:05,723 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:05,783 [INFO] [DB] INSERTED conversation 'Untitled' into database
+2026-12-01 13:40:05,784 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:05,802 [INFO] [NEW] Detected file: 1796093864670.conversation.json
+2026-12-01 13:40:07,303 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796093864670.conversation.json
+2026-12-01 13:40:07,347 [INFO] [CLASSIFY] Session 1796093864670: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:40:07,350 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:07,400 [INFO] [DB] INSERTED conversation 'DeepThought! You've ' into database
+2026-12-01 13:40:07,400 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:07,417 [INFO] [NEW] Detected file: 1796096204705.conversation.json
+2026-12-01 13:40:08,918 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796096204705.conversation.json
+2026-12-01 13:40:08,963 [INFO] [CLASSIFY] Session 1796096204705: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:08,965 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:09,016 [INFO] [DB] INSERTED conversation 'ARGB Upgrade & Python Surgery' into database
+2026-12-01 13:40:09,016 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:09,034 [INFO] [NEW] Detected file: 1796100252405.conversation.json
+2026-12-01 13:40:10,535 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796100252405.conversation.json
+2026-12-01 13:40:10,547 [INFO] [CLASSIFY] Session 1796100252405: Phase=Phase 3, ROI=MED
+2026-12-01 13:40:10,550 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:10,614 [INFO] [DB] INSERTED conversation 'Social Interface Boot' into database
+2026-12-01 13:40:10,626 [INFO] [NEW] Detected file: 1796143582403.conversation.json
+2026-12-01 13:40:12,127 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796143582403.conversation.json
+2026-12-01 13:40:12,163 [INFO] [CLASSIFY] Session 1796143582403: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:12,167 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:12,222 [INFO] [DB] INSERTED conversation 'Hey Deeps, good morn' into database
+2026-12-01 13:40:12,223 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:12,241 [INFO] [NEW] Detected file: 1796146312695.conversation.json
+2026-12-01 13:40:13,742 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796146312695.conversation.json
+2026-12-01 13:40:13,855 [INFO] [CLASSIFY] Session 1796146312695: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:13,858 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:13,905 [INFO] [DB] INSERTED conversation 'DeepThought Memory System Architecture' into database
+2026-12-01 13:40:13,905 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:13,924 [INFO] [NEW] Detected file: 1796151806667.conversation.json
+2026-12-01 13:40:15,425 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796151806667.conversation.json
+2026-12-01 13:40:15,448 [INFO] [CLASSIFY] Session 1796151806667: Phase=Phase 3, ROI=HIGH
+2026-12-01 13:40:15,450 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:15,513 [INFO] [DB] INSERTED conversation 'Persistent Memory Audit' into database
+2026-12-01 13:40:15,515 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:15,574 [INFO] [NEW] Detected file: 1796152819606.conversation.json
+2026-12-01 13:40:17,076 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796152819606.conversation.json
+2026-12-01 13:40:17,165 [INFO] [CLASSIFY] Session 1796152819606: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:17,168 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:17,229 [INFO] [DB] INSERTED conversation 'PIM Protocol Deployment' into database
+2026-12-01 13:40:17,229 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:17,249 [INFO] [NEW] Detected file: 1796155962678.conversation.json
+2026-12-01 13:40:18,750 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796155962678.conversation.json
+2026-12-01 13:40:18,798 [INFO] [CLASSIFY] Session 1796155962678: Phase=Phase 1, ROI=HIGH
+2026-12-01 13:40:18,802 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:18,861 [INFO] [DB] INSERTED conversation 'Persistent Entity Foundation Deploy' into database
+2026-12-01 13:40:18,861 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:18,879 [INFO] [NEW] Detected file: 1796159169477.conversation.json
+2026-12-01 13:40:20,380 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796159169477.conversation.json
+2026-12-01 13:40:20,460 [INFO] [CLASSIFY] Session 1796159169477: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:20,464 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:20,536 [INFO] [DB] INSERTED conversation 'DeepThought, resume ' into database
+2026-12-01 13:40:20,537 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:20,555 [INFO] [NEW] Detected file: 1796160330312.conversation.json
+2026-12-01 13:40:22,056 [INFO] [WATCH] Processing new/modified file: C:\Users\Rob\.lmstudio\conversations\1796160330312.conversation.json
+2026-12-01 13:40:22,108 [INFO] [CLASSIFY] Session 1796160330312: Phase=Phase 2, ROI=HIGH
+2026-12-01 13:40:22,111 [INFO] [DB] Updated temporal index for 2026-12-01
+2026-12-01 13:40:22,168 [INFO] [DB] INSERTED conversation 'Untitled' into database
+2026-12-01 13:40:22,168 [INFO] [LOG] HIGH ROI entry appended to daily log: I:\DeepThought\04_SYSTEM_AUTOMATION\Persistent Integrated Memory Protocol\DAILY_CONVERSATION_LOGS\2026-12-01_log.md
+2026-12-01 13:40:22,186 [INFO] [SCAN COMPLETE] Found 32 total files — processed 32 new/modified

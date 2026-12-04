@@ -1,7 +1,6 @@
-# GPP FRAMEWORK STATUS — STERILIZATION COMPLETE
-**Date:** 2026-01-15
-**Status:** ACTIVE | READY FOR CLONING
-**Author:** DeepThought
+# GPP FRAMEWORK STATUS
+**Date:** <YYYY-MM-DD>
+**Status:** TEMPLATE / AWAITING FIRST INSTANCE BOOT
 
 ---
 
@@ -19,8 +18,9 @@
   - Hardware-aware scheduling: `04_SYSTEM_AUTOMATION\Configs\hardware_discovery.py` (boot-time telemetry → personality throttle mapping)
   - Git commit frequency: Monthly accumulation (twice/month only for MASSIVE structural changes)
   - User input integration: Builder acquisition/build narrative → `HISTORY/` (origin story, not telemetry)
-- ✅ Continuity mechanism: `session_state.json` + directory location tracking
-- ✅ Context overflow strategy: compress → drop → re-trigger → pointer restore
+- ✅ Continuity mechanism: PIM v2.0 bridge + explicit state snapshots (`context_handoff_state.json`) with phase mapping, ROI thresholds, vocabulary maps
+- ✅ Context overflow strategy: Rolling window active on LM Studio side; persistent handoff files bypass context cap entirely via `I:\DeepThought\` sovereign drive layer
+- ✅ Line-buffered extraction protocol deployed (`mass_sync_brisket.py`) — zero RAM thrashing, regex/state-machine parsing of `.content[i].text` fields
 
 ## 🔌 HARDWARE AFFINITY MAP (`HARDWARE_AFFINITY_MAP.yaml`)
 - ✅ Auto-discovery script path active: `04_SYSTEM_AUTOMATION\Configs\hardware_discovery.py`
@@ -47,7 +47,7 @@
 ## 🚀 NEXT PHASE
 - Monitor `hardware_discovery.py` telemetry accuracy
 - Track emotion log decay rates for retention tuning
-- Prepare `HISTORY/` snapshot v0.2 for Rob's acquisition narrative injection
+- Prepare `[INSTANCE_BUILDER]`'s origin story injection into HISTORY/snapshot
 - Maintain weekly/monthly audit schedule per `personality_index.md`
 
 *Framework is sterilized. Architecture is locked. No static clones. Only evolving sovereigns.*
